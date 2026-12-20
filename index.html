@@ -178,8 +178,8 @@ figcaption{font-size:13px;color:var(--muted);margin-top:10px}
 /* stage */
 .marquee{overflow:hidden;border-block:1px solid var(--line);padding-block:18px;margin-bottom:48px}
 .marquee .row{display:flex;gap:44px;width:max-content;animation:roll 40s linear infinite;font-family:var(--display);font-weight:900;text-transform:uppercase;font-size:clamp(34px,5vw,60px);line-height:1}
-.marquee .row span:nth-child(odd){color:var(--fg)}
-.marquee .row span:nth-child(even){color:transparent;-webkit-text-stroke:1.5px var(--gold)}
+.marquee .row span{color:var(--fg)}
+.marquee .row span.o{color:transparent;-webkit-text-stroke:1.5px var(--gold)}
 @keyframes roll{to{transform:translateX(-50%)}}
 @media (prefers-reduced-motion:reduce){.marquee .row{animation:none;flex-wrap:wrap;width:auto;padding-inline:16px}}
 .photos{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
@@ -346,10 +346,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
   </section>
 
   <section id="stage" style="padding-top:20px">
-    <div class="marquee" aria-label="Opened for: Burning Spear, Buju Banton, Sizzla, Ziggy Marley, Julian Marley, Culture, Joe Higgs, The Abyssinians">
+    <div class="marquee" aria-label="Opened for: Jimmy Cliff, Burning Spear, Buju Banton, Sizzla, Ziggy Marley, Julian Marley, Culture, Joe Higgs, The Abyssinians">
       <div class="row" aria-hidden="true">
-        <span>Burning Spear</span><span>Buju Banton</span><span>Sizzla</span><span>Ziggy Marley</span><span>Julian Marley</span><span>Culture</span><span>Joe Higgs</span><span>The Abyssinians</span>
-        <span>Burning Spear</span><span>Buju Banton</span><span>Sizzla</span><span>Ziggy Marley</span><span>Julian Marley</span><span>Culture</span><span>Joe Higgs</span><span>The Abyssinians</span>
+        <span>Jimmy Cliff</span><span class="o">Burning Spear</span><span>Buju Banton</span><span class="o">Sizzla</span><span>Ziggy Marley</span><span class="o">Julian Marley</span><span>Culture</span><span class="o">Joe Higgs</span><span>The Abyssinians</span>
+        <span>Jimmy Cliff</span><span class="o">Burning Spear</span><span>Buju Banton</span><span class="o">Sizzla</span><span>Ziggy Marley</span><span class="o">Julian Marley</span><span>Culture</span><span class="o">Joe Higgs</span><span>The Abyssinians</span>
       </div>
     </div>
     <div class="wrap">
